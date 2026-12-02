@@ -1,0 +1,29 @@
+@use '../abstracts' as *;
+
+@layer components {
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 56px;
+    padding: 0 48px;
+    font-size: rem(16);
+    font-weight: 600;
+    color: var(--color-inverse-text);
+    background-color: var(--color-inverse);
+    border-radius: 999px;
+    transition: opacity var(--transition);
+
+    &:hover {
+      opacity: 0.85;
+    }
+  }
+}
+
+@layer components {
+  .btn--outline {
+    color: var(--color-ink);
+    background-color: transparent;
+    border: 1.5px solid var(--color-ink);
+  }
+}

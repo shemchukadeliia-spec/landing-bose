@@ -1,0 +1,20 @@
+section#recommended.recommended
+  .container
+    h2.section-heading.recommended__heading Recommended
+    ul.grid.recommended__list
+      each item in products
+        li.recommended__item
+          article.product-card
+            .product-card__media
+              +picture({
+                name: item.image,
+                alt: item.alt,
+                className: "product-card__img",
+                widths: [280, 560],
+                width: 560,
+                height: 560,
+                sizes: "(min-width: 1280px) 324px, (min-width: 768px) 600px, 100vw",
+              }).product-card__picture
+            h3.product-card__title= item.title
+            p.product-card__category= item.category
+            p.product-card__price= item.price

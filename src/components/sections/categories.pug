@@ -1,0 +1,27 @@
+section#categories.categories
+  .container
+    h2.section-heading.categories__heading
+      | Browse Bose
+      br
+      | products by category
+    ul.categories__list
+      each cat in categories
+        li.category
+          .category__media
+            each img in cat.images
+              a.category__item(class=`category__item--${img.span}` href=cat.href aria-label=cat.label)
+                +picture({
+                  name: img.name,
+                  alt: img.alt,
+                  className: "category__img",
+                  widths: [400, 800],
+                  width: img.width,
+                  height: img.height,
+                  sizes:
+                    img.span === "wide"
+                      ? "(min-width: 1280px) 672px, 100vw"
+                      : "(min-width: 1280px) 324px, 100vw",
+                })
+          h3.category__label= cat.label
+    .categories__more
+      a.btn(href="#categories") View all

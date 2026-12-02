@@ -1,0 +1,8 @@
+// Єдина точка входу. Абстракції не дають CSS. Далі — порядок шарів і самі шари.
+@use 'abstracts';
+@use 'layers';
+@use 'reset';
+@use 'base';
+@use 'layout';
+@use 'components';
+@use 'utilities';

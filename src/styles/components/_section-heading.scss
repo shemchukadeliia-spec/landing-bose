@@ -1,0 +1,19 @@
+@use '../abstracts' as *;
+
+@layer components {
+  .section-heading {
+    font-weight: 700;
+    font-size: rem(28);
+    line-height: 1.1;
+    text-align: center;
+    color: var(--color-text);
+
+    @include mq(md) {
+      font-size: rem(40);
+    }
+
+    @include mq(lg) {
+      font-size: rem(48);
+    }
+  }
+}

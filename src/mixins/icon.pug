@@ -1,0 +1,32 @@
+//- Інлайн-SVG іконки (замінити шляхи на експортовані з Figma)
+mixin icon(name, size = 24)
+  svg.icon(
+    class=`icon--${name}`
+    width=size
+    height=size
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="1.8"
+    aria-hidden="true"
+  )&attributes(attributes)
+    case name
+      when "menu"
+        path(d="M3 6h18M3 12h18M3 18h18")
+      when "close"
+        path(d="M6 6l12 12M18 6 6 18")
+      when "search"
+        circle(cx="11" cy="11" r="7")
+        path(d="M21 21l-4.3-4.3")
+      when "cart"
+        path(d="M3 4h2l2.4 12.4a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L21 8H6")
+        circle(cx="9" cy="20" r="1")
+        circle(cx="18" cy="20" r="1")
+      when "arrow"
+        path(d="M5 12h14M13 6l6 6-6 6")
+      when "phone"
+        path(
+          d="M6.5 3h3l1.5 5-2 1.5a12 12 0 0 0 5 5l1.5-2 5 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.2 2 2 0 0 1 6.5 3z"
+        )
+      default
+        circle(cx="12" cy="12" r="9")

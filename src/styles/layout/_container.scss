@@ -1,0 +1,14 @@
+@use '../abstracts' as *;
+
+@layer layout {
+  // Контейнер: зовнішні поля за брейкпоінтами, контент центрований, max 1020 на lg
+  .container {
+    width: 100%;
+    padding-inline: var(--grid-margin);
+    margin-inline: auto;
+
+    @include mq(lg) {
+      max-width: calc(var(--container-max) + var(--grid-margin) * 2);
+    }
+  }
+}

@@ -1,0 +1,33 @@
+section#top.hero
+  .hero__media
+    +picture({
+      name: "hero",
+      alt: "Woman wearing white Bose headphones against the sky",
+      className: "hero__img",
+      widths: [480, 960, 1440],
+      width: 1440,
+      height: 1102,
+      sizes: "100vw",
+      eager: true,
+    })
+  .hero__inner.container
+    .hero__content
+      svg.hero__wave(
+        viewBox="0 0 64 64"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="3"
+        stroke-linecap="round"
+        aria-hidden="true"
+      )
+        each h, i in [18, 30, 46, 26, 54, 34, 22, 42, 14, 38, 24]
+          line(
+            x1=6 + i * 5.2
+            y1=32 - h / 2
+            x2=6 + i * 5.2
+            y2=32 + h / 2
+          )
+      h1.hero__title
+        | The world shades.
+        br
+        | Your music shines.

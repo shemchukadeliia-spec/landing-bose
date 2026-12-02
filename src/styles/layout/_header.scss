@@ -1,0 +1,27 @@
+@use '../abstracts' as *;
+
+@layer layout {
+  // Прозора шапка поверх hero
+  .header {
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 50;
+
+    &__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: var(--header-h);
+    }
+
+    &__actions {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+
+      @include mq(md) {
+        gap: 28px;
+      }
+    }
+  }
+}

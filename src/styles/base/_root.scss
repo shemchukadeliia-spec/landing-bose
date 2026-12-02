@@ -1,0 +1,52 @@
+@use 'sass:map';
+@use '../abstracts' as *;
+
+@layer base {
+  :root {
+    @each $name, $value in $colors {
+      --color-#{$name}: #{$value};
+    }
+
+    @each $name, $value in $fonts {
+      --font-#{$name}: #{$value};
+    }
+
+    --radius: #{$radius};
+    --transition: #{$transition};
+    --container-max: #{$container-max};
+    --header-h: #{map.get($header-height, 'base')};
+    --hero-h: #{map.get($hero-height, 'base')};
+
+    @include mq(md) {
+      --header-h: #{map.get($header-height, 'md')};
+      --hero-h: #{map.get($hero-height, 'md')};
+    }
+
+    @include mq(lg) {
+      --hero-h: #{map.get($hero-height, 'lg')};
+    }
+
+    // Параметри сітки (base → md → lg)
+    $g-base: map.get($grid, 'base');
+
+    --grid-cols: #{map.get($g-base, cols)};
+    --grid-gutter: #{map.get($g-base, gutter)};
+    --grid-margin: #{map.get($g-base, margin)};
+
+    @include mq(md) {
+      $g-md: map.get($grid, 'md');
+
+      --grid-cols: #{map.get($g-md, cols)};
+      --grid-gutter: #{map.get($g-md, gutter)};
+      --grid-margin: #{map.get($g-md, margin)};
+    }
+
+    @include mq(lg) {
+      $g-lg: map.get($grid, 'lg');
+
+      --grid-cols: #{map.get($g-lg, cols)};
+      --grid-gutter: #{map.get($g-lg, gutter)};
+      --grid-margin: #{map.get($g-lg, margin)};
+    }
+  }
+}

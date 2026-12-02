@@ -1,0 +1,6 @@
+dist
+node_modules
+package-lock.json
+.husky
+images-src
+src/assets/images

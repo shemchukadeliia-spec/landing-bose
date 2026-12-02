@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+.vscode/*
+!.vscode/extensions.json
+
+# Vituum auto-generated import files
+src/styles/**/+.css
+
+# husky internals
+.husky/_/
+
+# Робочі експорти з Figma (не частина проєкту)
+figma-export/

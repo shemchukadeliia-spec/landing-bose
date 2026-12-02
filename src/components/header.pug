@@ -1,0 +1,32 @@
+//- Прозора шапка поверх hero. Меню — на чекбоксі (без JS).
+header.header
+  input#nav-toggle.nav-toggle.visually-hidden(type="checkbox")
+  .container.header__inner
+    a.logo(href="#top" aria-label="Bose — home")
+      img.logo__img(
+        src="/src/assets/logo.png"
+        alt="Bose"
+        width="181"
+        height="22"
+      )
+    .header__actions
+      a.icon-button(href="tel:+18003794310" aria-label="Call Bose")
+        +icon("phone").icon-button__svg
+      label.icon-button.burger(for="nav-toggle" aria-label="Open menu")
+        +icon("menu").icon-button__svg
+  nav#main-nav.nav(aria-label="Primary")
+    .nav__bar.container
+      a.logo(href="#top" aria-label="Bose — home")
+        img.logo__img(
+          src="/src/assets/logo.png"
+          alt="Bose"
+          width="181"
+          height="22"
+        )
+      label.icon-button.nav__close(for="nav-toggle" aria-label="Close menu")
+        +icon("close").icon-button__svg
+    .nav__body.container
+      ul.nav__list
+        each item in navItems
+          li.nav__item
+            a.nav__link(href=item.href)= item.text

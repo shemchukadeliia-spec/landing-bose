@@ -1,0 +1,55 @@
+@use '../abstracts' as *;
+
+@layer components {
+  // Повноекранне меню (як у макеті Bose), кероване чекбоксом .nav-toggle, без JS
+  .nav {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    display: none;
+    flex-direction: column;
+    overflow-y: auto;
+    background-color: var(--color-bg);
+
+    &__bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: var(--header-h);
+    }
+
+    &__body {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      justify-content: center;
+      padding-block: 32px;
+    }
+
+    &__list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    &__link {
+      display: inline-block;
+      padding: 12px 0;
+      font-size: rem(28);
+      font-weight: 700;
+      color: var(--color-text);
+
+      @include mq(md) {
+        font-size: rem(36);
+      }
+
+      &:hover {
+        color: var(--color-muted);
+      }
+    }
+  }
+
+  .nav-toggle:checked ~ .nav {
+    display: flex;
+  }
+}

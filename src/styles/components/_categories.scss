@@ -1,0 +1,39 @@
+@use '../abstracts' as *;
+
+@layer components {
+  .categories {
+    padding-block: 56px;
+
+    @include mq(md) {
+      padding-block: 72px;
+    }
+
+    @include mq(lg) {
+      padding-block: 90px;
+    }
+
+    &__heading {
+      margin-bottom: 40px;
+
+      @include mq(lg) {
+        margin-bottom: 56px;
+      }
+    }
+
+    &__list {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+
+      @include mq(lg) {
+        gap: 56px;
+      }
+    }
+
+    &__more {
+      display: flex;
+      justify-content: center;
+      margin-top: 48px;
+    }
+  }
+}

@@ -1,0 +1,64 @@
+@use '../abstracts' as *;
+
+@layer components {
+  .why {
+    padding-block: 56px;
+
+    @include mq(md) {
+      padding-block: 72px;
+    }
+
+    @include mq(lg) {
+      padding-block: 90px;
+    }
+
+    &__inner {
+      row-gap: 32px;
+    }
+
+    &__title {
+      grid-column: 1 / -1;
+      font-size: rem(30);
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--color-text);
+
+      @include mq(md) {
+        font-size: rem(40);
+      }
+
+      @include mq(lg) {
+        grid-column: 1 / span 4;
+        font-size: rem(44);
+      }
+    }
+
+    &__content {
+      grid-column: 1 / -1;
+
+      @include mq(lg) {
+        grid-column: 6 / span 6;
+      }
+    }
+
+    &__features {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    &__feature {
+      font-size: rem(17);
+      font-weight: 700;
+      color: var(--color-text);
+    }
+
+    &__text {
+      max-width: 42ch;
+      font-size: rem(16);
+      line-height: 1.6;
+      color: var(--color-text);
+    }
+  }
+}

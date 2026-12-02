@@ -1,0 +1,31 @@
+@use '../abstracts' as *;
+
+@layer components {
+  .icon-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    color: var(--color-ink);
+
+    @include mq(md) {
+      width: 36px;
+      height: 36px;
+    }
+
+    &__svg {
+      width: 22px;
+      height: 22px;
+
+      @include mq(md) {
+        width: 26px;
+        height: 26px;
+      }
+    }
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+}

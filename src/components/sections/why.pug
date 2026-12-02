@@ -1,0 +1,12 @@
+section#why.why
+  .container
+    .grid.why__inner
+      h2.why__title
+        | Why buy direct
+        br
+        | from Bose
+      .why__content
+        ul.why__features
+          each f in whyFeatures
+            li.why__feature= f
+        p.why__text= whyText

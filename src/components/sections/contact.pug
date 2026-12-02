@@ -1,0 +1,43 @@
+section#contact.contact
+  .container
+    h2.section-heading.contact__heading Contact us
+    .grid.contact__inner
+      form.contact__form(action="#contact")
+        .field
+          label.visually-hidden(for="c-name") Name
+          input#c-name.field__input(
+            type="text"
+            name="name"
+            placeholder="Name"
+            autocomplete="name"
+          )
+        .field
+          label.visually-hidden(for="c-email") Email
+          input#c-email.field__input(
+            type="email"
+            name="email"
+            placeholder="Email"
+            autocomplete="email"
+          )
+        .field
+          label.visually-hidden(for="c-msg") Message
+          textarea#c-msg.field__input.field__input--area(
+            name="message"
+            rows="5"
+            placeholder="Message"
+          )
+        button.btn.btn--outline(type="submit") Send
+      address.contact__info
+        .contact__block
+          span.contact__label Phone
+          a.contact__value(href=`tel:${contact.phoneHref}`)= contact.phone
+        .contact__block
+          span.contact__label Email
+          a.contact__value(href=`mailto:${contact.email}`)= contact.email
+        .contact__block
+          span.contact__label Address
+          p.contact__value
+            each line, i in contact.address
+              = line
+              if i < contact.address.length - 1
+                br

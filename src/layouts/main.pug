@@ -1,0 +1,29 @@
+doctype html
+include ../mixins/index
+include ../data/site
+include ../data/products
+include ../data/categories
+include ../data/contact
+html(lang=siteMeta.lang)
+  head
+    block meta
+      meta(charset="utf-8")
+      meta(name="viewport" content="width=device-width, initial-scale=1")
+      meta(name="description" content=siteMeta.description)
+    block title
+      title= siteMeta.title
+    block styles
+      link(rel="stylesheet" href="/src/styles/main.scss")
+  body
+    //- Debug-сітка (чекбокс вмикає накладання колонок, без JS)
+    input#grid-debug.grid-debug-check.visually-hidden(type="checkbox")
+    label.grid-debug-toggle(for="grid-debug") grid
+    .grid-debug(aria-hidden="true")
+      .grid-debug__inner
+        .grid-debug__cols
+          - for (let i = 0; i < 12; i++)
+            span.grid-debug__col
+    block header
+    main#main
+      block content
+    block footer

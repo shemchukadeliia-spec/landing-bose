@@ -1,0 +1,35 @@
+@use '../abstracts' as *;
+
+@layer components {
+  .recommended {
+    padding-block: 56px;
+
+    @include mq(md) {
+      padding-block: 72px;
+    }
+
+    @include mq(lg) {
+      padding-block: 90px;
+    }
+
+    &__heading {
+      margin-bottom: 40px;
+
+      @include mq(lg) {
+        margin-bottom: 56px;
+      }
+    }
+
+    &__list {
+      row-gap: 48px;
+    }
+
+    &__item {
+      grid-column: 1 / -1;
+
+      @include mq(lg) {
+        grid-column: span 4;
+      }
+    }
+  }
+}

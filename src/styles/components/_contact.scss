@@ -1,0 +1,67 @@
+@use '../abstracts' as *;
+
+@layer components {
+  .contact {
+    padding-block: 56px;
+
+    @include mq(md) {
+      padding-block: 72px;
+    }
+
+    @include mq(lg) {
+      padding-block: 90px;
+    }
+
+    &__heading {
+      margin-bottom: 40px;
+
+      @include mq(lg) {
+        margin-bottom: 56px;
+      }
+    }
+
+    &__inner {
+      row-gap: 40px;
+    }
+
+    &__form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      grid-column: 1 / -1;
+
+      @include mq(lg) {
+        grid-column: 1 / span 6;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+
+    &__info {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      font-style: normal;
+      grid-column: 1 / -1;
+
+      @include mq(lg) {
+        grid-column: 8 / span 5;
+      }
+    }
+
+    &__label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: rem(14);
+      color: var(--color-muted);
+    }
+
+    &__value {
+      font-size: rem(18);
+      line-height: 1.5;
+      color: var(--color-text);
+    }
+  }
+}
