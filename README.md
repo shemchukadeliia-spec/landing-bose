@@ -5,8 +5,7 @@
 
 - **Макет:** Figma «BOSE-New-Version», сторінка v2 Bose (node-id 6703-88).
 - **Шрифт:** Inter (Google Fonts).
-- **Демо:** https://<username>.github.io/landing-bose/ _(додати після деплою)_
-
+- **Демо:** https://shemchukadeliia-spec.github.io/landing-bose/
 ## Команди
 
 Node.js LTS 20.19+ або 22+, npm.
