@@ -12,7 +12,8 @@ header.header
     .header__actions
       a.icon-button(href="tel:+18003794310" aria-label="Call Bose")
         +icon("phone").icon-button__svg
-      label.icon-button.burger(for="nav-toggle" aria-label="Open menu")
+      label.icon-button.burger(for="nav-toggle")
+        span.visually-hidden Open menu
         +icon("menu").icon-button__svg
   nav#main-nav.nav(aria-label="Primary")
     .nav__bar.container
@@ -23,7 +24,8 @@ header.header
           width="181"
           height="22"
         )
-      label.icon-button.nav__close(for="nav-toggle" aria-label="Close menu")
+      label.icon-button.nav__close(for="nav-toggle")
+        span.visually-hidden Close menu
         +icon("close").icon-button__svg
     .nav__body.container
       ul.nav__list
