@@ -3,7 +3,7 @@
 Лабораторна робота 10, **варіант 3: Bose, BEM + CSS `@layer`**. Адаптивний mobile-first лендінг з
 макета Figma, без JavaScript і UI-фреймворків. Побудований на інфраструктурі лаби 9.
 
-- **Макет:** Figma «BOSE-New-Version», сторінка v2 Bose (node-id 6703-88).
+- **Макет:** https://www.figma.com/design/xIVUXiPZ3hdpEFiIC0qbTL/BOSE-New-Version?node-id=6703-88&p=f&t=FuvfExmdRVPlZnT0-0
 - **Шрифт:** Inter (Google Fonts).
 - **Демо:** https://shemchukadeliia-spec.github.io/landing-bose/
 ## Команди
