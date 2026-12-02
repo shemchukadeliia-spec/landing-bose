@@ -6,6 +6,7 @@
 - **Макет:** https://www.figma.com/design/xIVUXiPZ3hdpEFiIC0qbTL/BOSE-New-Version?node-id=6703-88&p=f&t=FuvfExmdRVPlZnT0-0
 - **Шрифт:** Inter (Google Fonts).
 - **Демо:** https://shemchukadeliia-spec.github.io/landing-bose/
+
 ## Команди
 
 Node.js LTS 20.19+ або 22+, npm.
